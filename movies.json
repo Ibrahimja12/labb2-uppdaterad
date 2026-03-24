@@ -1,0 +1,22 @@
+[
+    {
+        "titel": "The Matrix",
+        "genre": "Sci-Fi",
+        "beskrivning": "En hacker upptäcker att verkligheten är en simulering"
+    },
+    {
+        "titel": "Titanic",
+        "genre": "Drama",
+        "beskrivning": "En kärlekshistoria ombord på ett sjunkande skepp"
+    },
+    {
+        "titel": "Miranda",
+        "genre": "Action",
+        "beskrivning": "Den envisa tjejen"
+    },
+    {
+        "titel": "YOUNG AND DUMB",
+        "genre": "comedy",
+        "beskrivning": "2 vänner som urförskar världen"
+    }
+]
